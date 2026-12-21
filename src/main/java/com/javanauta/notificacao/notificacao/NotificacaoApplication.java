@@ -1,4 +1,4 @@
-package com.javanauta.notificacao;
+package com.javanauta.notificacao.notificacao;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

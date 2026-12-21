@@ -1,4 +1,4 @@
-package com.javanauta.notificacao;
+package com.javanauta.notificacao.notificacao;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
