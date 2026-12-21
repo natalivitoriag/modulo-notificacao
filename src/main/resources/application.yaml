@@ -19,8 +19,8 @@ spring:
 
 envio:
   email:
-    remetente: natalivitoriag@gmail.com
-    nomeRemetente: 'Javanauta'
+    remetente:
+    nomeRemetente:
 
 server:
   port: 8082
