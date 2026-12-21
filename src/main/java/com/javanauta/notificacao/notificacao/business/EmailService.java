@@ -1,12 +1,12 @@
-package com.javanauta.notificacao.business;
+package com.javanauta.notificacao.notificacao.business;
 
-import com.javanauta.notificacao.business.dto.TarefasDTO;
+import com.javanauta.notificacao.notificacao.business.dto.TarefasDTO;
+import com.javanauta.notificacao.notificacao.infrastructure.exceptions.EmailException;
 import jakarta.mail.MessagingException;
-import jakarta.mail.internet.AddressException;
 import jakarta.mail.internet.InternetAddress;
 import jakarta.mail.internet.MimeMessage;
 import lombok.RequiredArgsConstructor;
-import lombok.Value;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.mail.javamail.JavaMailSender;
 import org.springframework.mail.javamail.MimeMessageHelper;
 import org.springframework.stereotype.Service;
@@ -48,7 +48,8 @@ public class EmailService {
             mimeMessageHelper.setText(template, true);
             javaMailSender.send(mensagem);
         } catch (MessagingException | UnsupportedEncodingException e) {
-            throw new RuntimeException(e);
+            throw new EmailException("Erro ao enviar o email ", e.getCause());
         }
+
     }
 }
